@@ -1,0 +1,10 @@
+{
+  "name": "launch-my-saas",
+  "version": "1.0.0",
+  "description": "Plan a SaaS or side-project launch from your repo: launch copy, the right launch directories (free plan, dofollow, wait), and a dated plan.",
+  "author": { "name": "LaunchWren", "email": "hello@launchwren.com", "url": "https://launchwren.com" },
+  "homepage": "https://launchwren.com/where-to-launch-your-saas",
+  "repository": "https://github.com/launchwren/launch-my-saas",
+  "license": "MIT",
+  "keywords": ["launch", "saas", "startup", "product-hunt-alternatives", "launch-directories", "marketing", "seo"]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "launchwren": { "type": "http", "url": "https://launchwren.com/mcp" }
+  }
+}

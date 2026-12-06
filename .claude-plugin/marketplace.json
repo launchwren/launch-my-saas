@@ -1,0 +1,12 @@
+{
+  "name": "launchwren",
+  "description": "Plan and run a SaaS launch from your coding agent, with open data on 170+ launch directories.",
+  "owner": { "name": "LaunchWren", "email": "hello@launchwren.com", "url": "https://launchwren.com" },
+  "plugins": [
+    {
+      "name": "launch-my-saas",
+      "source": "./plugins/launch-my-saas",
+      "description": "Reads your project, writes the launch copy, and picks the launch directories that fit it, with a dated plan in LAUNCH_PLAN.md."
+    }
+  ]
+}
